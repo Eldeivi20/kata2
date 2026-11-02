@@ -6,11 +6,13 @@ import java.util.List;
 public class Main {
     static void main() throws IOException {
         try (InputStream in = new FileInputStream("movies.tsv")){
-            List<Movie> movies = new TsvMovieLoader().load(in);
-            for (Movie movie : movies){
-                System.out.println(movie);
-            }
+            run(in, System.out);
         }
+    }
+
+    private static void run(InputStream in, OutputStream out) throws IOException {
+        List<Movie> movies = new TsvMovieLoader().load(in);
+        new SummaryWriter(out).write(MovieSummary.countByDirector(movies));
     }
 
 }
