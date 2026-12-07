@@ -114,4 +114,4 @@ Error: Cannot read URL: https://no-existe.invalid/movies.tsv
 
 ## Vídeo explicativo
 
-Vídeo (máximo 7 minutos): **[ver vídeo](PEGA_AQUI_EL_ENLACE_AL_VIDEO)**
+Vídeo: **[ver vídeo](https://youtu.be/utRA6UrQQbQ)**
