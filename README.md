@@ -20,7 +20,7 @@ La lógica es la misma sea cual sea el origen de los datos (fichero o URL) y el 
 mvn clean test                                   # compila y pasa los tests
 java -cp target/classes software.ulpgc.katas.Main                 # lee movies.tsv
 java -cp target/classes software.ulpgc.katas.Main otro.tsv        # lee otro fichero
-java -cp target/classes software.ulpgc.katas.Main https://raw.githubusercontent.com/<tu-cuenta>/kata2/master/movies.tsv   # lee desde una URL
+java -cp target/classes software.ulpgc.katas.Main https://raw.githubusercontent.com/Eldeivi20/kata2/master/movies.tsv   # lee desde una URL
 ```
 
 En IntelliJ IDEA basta con abrir el proyecto y ejecutar `Main`. El programa escribe el resumen en la consola y también en el fichero `summary.tsv`, que git ignora.
